@@ -21,7 +21,7 @@
     "preact": "^10.29.8"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12",
     "wxt": "^0.21.5"
