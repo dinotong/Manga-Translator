@@ -101,5 +101,6 @@ cd spike && npx tsc --noEmit && npm test   # harness
 - ชื่อห้อง: `[HB·manga-translator] <งาน>` (ไม่มี `@`)
 - เจ้าของสั่ง `ทำ HB-xxx` = เปิดใบงาน `../homebase/queue/open/HB-xxx-*.md` แล้วทำตามนั้น
   จบหรือค้าง: แก้หัวใบ (`status` `by` `next` `updated`) + เติมผลสั้น ๆ ในเนื้อใบ แล้ว commit + push **เฉพาะไฟล์ใบงานนั้น** ในรีโป homebase
+  ก่อน push ให้ `git pull --rebase` (ห้องอื่นอาจแก้ homebase อยู่) · ชนกันให้แก้ให้รวมทั้งสองฝั่ง · **ห้าม `push --force`**
 - งานที่เจ้าของควรรู้ข้ามโปรเจกต์ (สถานะเปลี่ยน รุ่นใหม่ ตัดสินเรื่องใหญ่) บอกในรายงานจบงาน ห้อง homebase จะอัปเดตโปรไฟล์ `../homebase/projects/manga-translator.md`
 - กติกาของรีโปนี้ (ข้างบน) ยังใช้ครบทุกข้อ ย่อหน้านี้เพิ่มแค่การเชื่อมกับ homebase
